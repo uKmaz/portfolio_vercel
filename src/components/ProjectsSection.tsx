@@ -66,6 +66,22 @@ const ProjectsSection = ({ filter }: { filter?: "se" | "gd" }) => {
       type: "se"
     },
     {
+      title: "MercanNet",
+      role: "Full-Stack Developer · 3rd Place, EcoZeka Hackathon 2026 (24 hours, team of 2)",
+      dates: "Nov 2026",
+      description:
+        "Citizen-science platform that flags at-risk coral reefs on the Turkish coast with NOAA satellite temperature data and detects coral bleaching in photos taken by divers and swimmers.",
+      highlights: [
+        "Built the FastAPI backend serving a PyTorch image model with Grad-CAM explanations.",
+        "Mobile web app with a map of dive sites, missions opened automatically by heat-stress risk, and points for contributors.",
+        "Daily NOAA Coral Reef Watch data updates and LLM-written PDF reports for conservation NGOs."
+      ],
+      technologies: ["Python", "FastAPI", "PyTorch", "SQLite", "Leaflet", "NOAA data", "LLM"],
+      links: [],
+      featured: true,
+      type: "se"
+    },
+    {
       title: "Butik, E-commerce Template",
       dates: "Aug 2026 - Present",
       status: "Live",
@@ -103,7 +119,7 @@ const ProjectsSection = ({ filter }: { filter?: "se" | "gd" }) => {
     },
     { ...reachEngine, featured: false, type: "se" },
     {
-      title: "Süprüz (formerly EcoBite)",
+      title: "Süprüz",
       role: "Co-Founder & Full-Stack Engineer (team of 5)",
       dates: "Nov 2025 - Jun 2026",
       status: "Closed",
